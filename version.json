@@ -1,7 +1,7 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.0.3",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.3/ExamLens-v1.0.3.apk",
-    "sha256":  "67dfc7648f617bea3c3e2c929aa0591535eb08bd35d5d9347eb801413ff63440",
-    "changelog":  "Phiên bản 1.0.3 (ExamLens): Nâng cấp toàn bộ giao diện tối giản Cobalt-Slate (Light \u0026 Dark), thanh điều hướng 4 tab kèm nút + Tạo kỳ thi, modal Tạo kỳ thi dạng Accordion, hiển thị điểm thành phần P1/P2/P3 trong lịch sử \u0026 xem bài chấm, thêm tính năng xóa mã đề an toàn và bổ sung thông tin tác giả Lê Phúc Khang."
+    "versionCode":  5,
+    "versionName":  "1.0.4",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.4/ExamLens-v1.0.4.apk",
+    "sha256":  "d5b05f2c175e3626132d3d69e1d6a7a0b9bdbd75ff8f3127a44797535fce1f3a",
+    "changelog":  "Phiên bản 1.0.4 (ExamLens): Thêm tính năng tải file ZIP toàn bộ ảnh bài chấm kèm tiêu đề tổng điểm, điểm thành phần P1/P2/P3 và vòng chấm 4 màu; sửa lỗi nảy modal Tạo kỳ thi; tối ưu thẻ điểm màn hình xem phiếu vừa quét; sửa chuẩn hóa Phần III chỉ chuẩn hóa dấu ,/. (giữ nguyên chữ số theo đề) và sửa lỗi bật/tắt âm thanh bíp \u0026 rung phản hồi có tác dụng ngay lập tức."
 }
