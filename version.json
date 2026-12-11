@@ -1,7 +1,7 @@
 {
-    "versionCode":  2,
-    "versionName":  "1.0.1",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.1/tro-li-cham-thi-v1.0.1.apk",
-    "sha256":  "03da842eb1eb121fe953a37a02d149ce424ea6ef1838decda3ff315a9a725c37",
-    "changelog":  "Phiên bản 1.0.1: Quét mã QR tự động siêu nhạy bằng ML Kit (kích hoạt bản quyền và nạp đáp án), bỏ dữ liệu mẫu ảo mặc định, bổ sung Thêm/Đổi tên/Xóa Lớp học, Học sinh và Kỳ thi."
+    "versionCode":  3,
+    "versionName":  "1.0.2",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.2/ExamLens-v1.0.2.apk",
+    "sha256":  "be23a105d573f19a13800904056f4365e2867a385d7f017593698064d2e39b4b",
+    "changelog":  "Phiên bản 1.0.2 (ExamLens): Đổi tên \u0026 logo ExamLens, vòng chấm 4 màu (đúng/sai/gợi ý/mờ), 3 chế độ chụp (Liên tục / Tự chụp xem trước / Chụp tay), và hỗ trợ nhập trực tiếp Excel ma trận ngang Đề \\ Câu."
 }
