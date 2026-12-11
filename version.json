@@ -1,7 +1,7 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.0/tro-li-cham-thi-v1.0.0.apk",
-    "sha256":  "d21fe64dbe5de2b53f14c1a70e98380c9a3f68694774126fa5011625f26a541e",
-    "changelog":  "Phiên bản 1.0.0: Chấm phiếu CV 1239, hỗ trợ bài kiểm tra không cần SBD kèm ảnh cắt Họ tên, phóng to ảnh bài chấm, bản quyền offline Ed25519 và tự cập nhật trong app."
+    "versionCode":  2,
+    "versionName":  "1.0.1",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.1/tro-li-cham-thi-v1.0.1.apk",
+    "sha256":  "03da842eb1eb121fe953a37a02d149ce424ea6ef1838decda3ff315a9a725c37",
+    "changelog":  "Phiên bản 1.0.1: Quét mã QR tự động siêu nhạy bằng ML Kit (kích hoạt bản quyền và nạp đáp án), bỏ dữ liệu mẫu ảo mặc định, bổ sung Thêm/Đổi tên/Xóa Lớp học, Học sinh và Kỳ thi."
 }
