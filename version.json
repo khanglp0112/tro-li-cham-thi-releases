@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.5",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.5/ExamLens-v1.0.5.apk",
-    "sha256":  "91d44abcc9b6da941cd4add69a4720791114b09705898ac7774e1237def30424",
-    "changelog":  "Hệ thống quản lý \u0026 thu hồi bản quyền ký số Ed25519 (revocations.json), đồng bộ nền offline-first trên Android, chế độ chỉ đọc an toàn dữ liệu cũ khi bị thu hồi, và nâng cấp Cổng Quản Trị Web (thu hồi/khôi phục, chặn thiết bị, đổi máy 1 bước, gia hạn nhanh, đồng bộ GitHub 1 chạm)."
+    "versionCode":  7,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.6/ExamLens-v1.0.6.apk",
+    "sha256":  "94d149f881b31b821a572c4dfdce35a3d5ccffc86644bcd9d3a7acd38047277c",
+    "changelog":  "Nâng cấp giao diện Optical Liquid Glass chuẩn iOS 26 (Sáng \u0026 Tối), thanh Bottom Bar nổi với Active Glass Capsule trượt mượt, Top App Bar hòa nền khi cuộn, thanh chọn Segmented trượt mượt, đồng bộ nút kính, chip lọc, ô tìm kiếm và biểu đồ phổ điểm."
 }
