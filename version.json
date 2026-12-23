@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.6",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.6/ExamLens-v1.0.6.apk",
-    "sha256":  "94d149f881b31b821a572c4dfdce35a3d5ccffc86644bcd9d3a7acd38047277c",
-    "changelog":  "Nâng cấp giao diện Optical Liquid Glass chuẩn iOS 26 (Sáng \u0026 Tối), thanh Bottom Bar nổi với Active Glass Capsule trượt mượt, Top App Bar hòa nền khi cuộn, thanh chọn Segmented trượt mượt, đồng bộ nút kính, chip lọc, ô tìm kiếm và biểu đồ phổ điểm."
+    "versionCode":  8,
+    "versionName":  "1.0.7",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.7/ExamLens-v1.0.7.apk",
+    "sha256":  "63a03cccf2c482328ecb147755c23cbce0163aaaee51f3a47c41aabecb2718b2",
+    "changelog":  "Hỗ trợ mã đề 3 số và 4 số theo từng kỳ thi (mặc định 3 số cho kỳ thi mới, giữ nguyên 4 số cho kỳ thi cũ); chỉ đọc 3 cột đầu và bỏ qua cột 4 trên phiếu CV 1239; hộp thoại + Thêm mã cho phép nhập mã tùy ý; kiểm tra nghiêm ngặt khi nhập Excel/QR và cập nhật công cụ Web tạo QR."
 }

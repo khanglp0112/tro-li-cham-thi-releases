@@ -857,10 +857,38 @@
   // =========================================================================
   // 3. Answer Key Parser (Horizontal Đề \ Câu + Wide Matrix + Long Table)
   // =========================================================================
-  function normalizeExamCode(raw) {
+  function normalizeExamCode(raw, minDigits = 3) {
     const t = String(raw ?? '').trim();
     if (!t || !/^\d{1,4}$/.test(t)) return null;
-    return t.padStart(4, '0');
+    return t.length >= minDigits ? t : t.padStart(minDigits, '0');
+  }
+  function detectCodeMinDigits(rows, hdrIdx, lower, horizCols) {
+    const candidates = [];
+    if (isLongTableHeader(lower)) {
+      const codeCol = lower.findIndex(c => c.includes('mã đề') || c.includes('ma de') || c === 'made' || c === 'ma_de' || c === 'code' || c === 'exam_code');
+      if (codeCol >= 0) {
+        for (let r = hdrIdx + 1; r < rows.length; r++) {
+          const val = String(rows[r]?.[codeCol] ?? '').trim();
+          if (val) candidates.push(val);
+        }
+      }
+    } else if (horizCols) {
+      for (let r = hdrIdx + 1; r < rows.length; r++) {
+        const val = String(rows[r]?.[0] ?? '').trim();
+        if (val) candidates.push(val);
+      }
+    } else {
+      const header = rows[hdrIdx] || [];
+      const partCol = lower.findIndex(c => c === 'phần' || c === 'phan' || c === 'part');
+      let qCol = lower.findIndex(c => c === 'câu' || c === 'cau' || c === 'question' || c === 'stt');
+      if (qCol < 0) qCol = 0;
+      for (let i = 0; i < header.length; i++) {
+        if (i === partCol || i === qCol) continue;
+        const val = String(header[i] ?? '').trim();
+        if (val) candidates.push(val);
+      }
+    }
+    return candidates.some(c => /^\d{4}$/.test(c)) ? 4 : 3;
   }
   function normalizeP1(raw) {
     const u = String(raw ?? '').trim().toUpperCase();
@@ -1019,6 +1047,7 @@
     let layout = '';
 
     const horizCols = !isLongTableHeader(lower) ? classifyHorizontalColumns(header) : null;
+    const minDigits = detectCodeMinDigits(rows, hdrIdx, lower, horizCols);
     if (isLongTableHeader(lower)) {
       layout = 'Bảng dọc (Mã đề / Phần / Câu / Đáp án)';
       const codeCol = lower.findIndex(c => c.includes('mã đề') || c.includes('ma de') || c === 'made' || c === 'ma_de' || c === 'code' || c === 'exam_code');
@@ -1030,7 +1059,7 @@
       for (let r = hdrIdx + 1; r < rows.length; r++) {
         const row = rows[r];
         if (!row || row.every(c => !c)) continue;
-        const code = normalizeExamCode(row[codeCol]);
+        const code = normalizeExamCode(row[codeCol], minDigits);
         if (!code) { errors.push(`Dòng ${r + 1}: Mã đề '${row[codeCol] || ''}' không hợp lệ.`); continue; }
         const ref = parseQuestionRef(partCol >= 0 ? row[partCol] : null, row[qCol]);
         if (!ref) { errors.push(`Dòng ${r + 1}: Không hiểu câu '${row[qCol]}'.`); continue; }
@@ -1048,7 +1077,7 @@
         if (!rawCode) continue;
         const hasAny = horizCols.some(cm => (row[cm.colIdx] || '').trim().length > 0);
         if (!hasAny) { skippedBlank++; continue; }
-        const code = normalizeExamCode(rawCode);
+        const code = normalizeExamCode(rawCode, minDigits);
         if (!code) { errors.push(`Dòng ${r + 1}: Mã đề '${rawCode}' không hợp lệ.`); continue; }
         const entry = getOrCreateCodeObj(keysMap, code);
         for (const cm of horizCols) {
@@ -1066,7 +1095,7 @@
       const codeCols = [];
       for (let i = 0; i < header.length; i++) {
         if (i === partCol || i === qCol) continue;
-        const code = normalizeExamCode(header[i]);
+        const code = normalizeExamCode(header[i], minDigits);
         if (code) codeCols.push({ colIdx: i, code });
       }
       if (codeCols.length === 0) {
@@ -1474,7 +1503,7 @@
     };
     rowsXml.push(buildRow(1, header));
     for (let i = 1; i <= 10; i++) {
-      rowsXml.push(buildRow(i + 1, [String(100 + i).padStart(4, '0')]));
+      rowsXml.push(buildRow(i + 1, [String(100 + i)]));
     }
 
     const sheetXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -1820,16 +1849,16 @@
       };
       const rows = [
         hdr,
-        padRow('0101', ['D','C','C','B','B','B','A','D','B','A'], ['D','S','D','D','S','D','S','D'], ['3.5','-3.9','2.12','8','1332','4.01']),
-        padRow('0102', ['B','D','D','A','B','C','D','B','A','C'], ['D','D','D','S','D','S','D','S'], ['2.12','8','-3.9','3.5','1332','4.01']),
+        padRow('101', ['D','C','C','B','B','B','A','D','B','A'], ['D','S','D','D','S','D','S','D'], ['3.5','-3.9','2.12','8','1332','4.01']),
+        padRow('102', ['B','D','D','A','B','C','D','B','A','C'], ['D','D','D','S','D','S','D','S'], ['2.12','8','-3.9','3.5','1332','4.01']),
       ];
       loadedSheets = [{ name: 'Sheet1 (Mẫu)', rows }];
       const sel = $('sheetSelect');
       sel.disabled = false;
       sel.innerHTML = `<option value="Sheet1 (Mẫu)">Sheet1 (Mẫu)</option>`;
-      $('examTitleInput').value = 'Toán 10 - Đề 1 (Mẫu 0101, 0102)';
+      $('examTitleInput').value = 'Toán 10 - Đề 1 (Mẫu 101, 102)';
       applyParsedSheet('Sheet1 (Mẫu)');
-      toast('Đã nạp dữ liệu mẫu 0101, 0102');
+      toast('Đã nạp dữ liệu mẫu 101, 102');
     };
   }
 
