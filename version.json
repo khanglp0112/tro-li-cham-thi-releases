@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.0.8",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.8/ExamLens-v1.0.8.apk",
-    "sha256":  "3185555ac9f885c84ab031d1f72b0be45a6e5f64f609d5329bbc19347f2a1cd0",
-    "changelog":  "Sửa triệt để lỗi nhập số câu \u0026 điểm/câu khi tùy chỉnh kỳ thi; hỗ trợ thang điểm trắc nghiệm tự do (5đ, 6đ, 7đ, 8đ... cho bài kiểm tra có tự luận), hiển thị điểm theo thang thực tế và tự điều chỉnh phổ điểm theo bước 1 điểm trên app \u0026 Excel."
+    "versionCode":  10,
+    "versionName":  "1.0.9",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.9/ExamLens-v1.0.9.apk",
+    "sha256":  "50c8212e2ca6feece300780a45372761f788b67dd36784fdb007869c5f31a3be",
+    "changelog":  "Hỗ trợ tự nhận diện 3 mẫu phiếu 2025 (CV 1239, QM 2025-A4 có phách \u0026 không phách); nâng cấp nắn phẳng cục bộ 16 khối + tinh chỉnh vi mô vòng tròn hết lệch ô; đọc độ đậm thích ứng 2 pha giảm báo tô mờ giả; hỗ trợ SBD 6 \u0026 8 số kèm khớp mềm và cắt ảnh Số phách; khóa khung Camera 5 khung sắc nét kèm thanh tiến trình và chạm lấy nét."
 }
