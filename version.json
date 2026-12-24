@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.0.7",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.7/ExamLens-v1.0.7.apk",
-    "sha256":  "63a03cccf2c482328ecb147755c23cbce0163aaaee51f3a47c41aabecb2718b2",
-    "changelog":  "Hỗ trợ mã đề 3 số và 4 số theo từng kỳ thi (mặc định 3 số cho kỳ thi mới, giữ nguyên 4 số cho kỳ thi cũ); chỉ đọc 3 cột đầu và bỏ qua cột 4 trên phiếu CV 1239; hộp thoại + Thêm mã cho phép nhập mã tùy ý; kiểm tra nghiêm ngặt khi nhập Excel/QR và cập nhật công cụ Web tạo QR."
+    "versionCode":  9,
+    "versionName":  "1.0.8",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.8/ExamLens-v1.0.8.apk",
+    "sha256":  "3185555ac9f885c84ab031d1f72b0be45a6e5f64f609d5329bbc19347f2a1cd0",
+    "changelog":  "Sửa triệt để lỗi nhập số câu \u0026 điểm/câu khi tùy chỉnh kỳ thi; hỗ trợ thang điểm trắc nghiệm tự do (5đ, 6đ, 7đ, 8đ... cho bài kiểm tra có tự luận), hiển thị điểm theo thang thực tế và tự điều chỉnh phổ điểm theo bước 1 điểm trên app \u0026 Excel."
 }
