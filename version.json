@@ -1,7 +1,7 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.0.10",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.10/ExamLens-v1.0.10.apk",
-    "sha256":  "87f550f43617787f133b9eb02f41147224419a80a276e8e75c6532f52d598548",
-    "changelog":  "Bổ sung đủ 3 mẫu phiếu PDF (CV 1239, A4 Chuẩn không phách, A4 Có phách) để lưu/chia sẻ và in trực tiếp trong Cài đặt; bấm trực tiếp vào bài ở Danh sách bài đã chấm để mở trình xem ảnh bài quét toàn màn hình (thu phóng, bật/tắt vòng chấm, chuyển nhanh bài trước/sau), bỏ mục sửa đáp án riêng lẻ cho gọn thao tác."
+    "versionCode":  12,
+    "versionName":  "1.0.11",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.11/ExamLens-v1.0.11.apk",
+    "sha256":  "870c25cb0254616b5152bc9864358da9471135c41a146d9a567db1d444bb4404",
+    "changelog":  "Chọn cố định 1 trong 3 mẫu phiếu (A4 Chuẩn, A4 Có phách, CV 1239) cho từng Kỳ thi để loại trừ hoàn toàn rủi ro nhận diện nhầm mẫu khi quét; khóa đồng bộ 1-1 SBD (6/8 số) và Mã đề (3/4 số) theo mẫu; chuẩn hóa lưu đúng SBD 6 số và 8 số trong Lớp học/Excel kèm khớp mềm; dọn mã thừa tối ưu độ ổn định."
 }
