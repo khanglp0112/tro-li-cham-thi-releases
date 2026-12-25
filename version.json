@@ -1,7 +1,7 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.0.9",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.9/ExamLens-v1.0.9.apk",
-    "sha256":  "50c8212e2ca6feece300780a45372761f788b67dd36784fdb007869c5f31a3be",
-    "changelog":  "Hỗ trợ tự nhận diện 3 mẫu phiếu 2025 (CV 1239, QM 2025-A4 có phách \u0026 không phách); nâng cấp nắn phẳng cục bộ 16 khối + tinh chỉnh vi mô vòng tròn hết lệch ô; đọc độ đậm thích ứng 2 pha giảm báo tô mờ giả; hỗ trợ SBD 6 \u0026 8 số kèm khớp mềm và cắt ảnh Số phách; khóa khung Camera 5 khung sắc nét kèm thanh tiến trình và chạm lấy nét."
+    "versionCode":  11,
+    "versionName":  "1.0.10",
+    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.10/ExamLens-v1.0.10.apk",
+    "sha256":  "87f550f43617787f133b9eb02f41147224419a80a276e8e75c6532f52d598548",
+    "changelog":  "Bổ sung đủ 3 mẫu phiếu PDF (CV 1239, A4 Chuẩn không phách, A4 Có phách) để lưu/chia sẻ và in trực tiếp trong Cài đặt; bấm trực tiếp vào bài ở Danh sách bài đã chấm để mở trình xem ảnh bài quét toàn màn hình (thu phóng, bật/tắt vòng chấm, chuyển nhanh bài trước/sau), bỏ mục sửa đáp án riêng lẻ cho gọn thao tác."
 }
