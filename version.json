@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.0.11",
-    "apkUrl":  "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.11/ExamLens-v1.0.11.apk",
-    "sha256":  "870c25cb0254616b5152bc9864358da9471135c41a146d9a567db1d444bb4404",
-    "changelog":  "Chọn cố định 1 trong 3 mẫu phiếu (A4 Chuẩn, A4 Có phách, CV 1239) cho từng Kỳ thi để loại trừ hoàn toàn rủi ro nhận diện nhầm mẫu khi quét; khóa đồng bộ 1-1 SBD (6/8 số) và Mã đề (3/4 số) theo mẫu; chuẩn hóa lưu đúng SBD 6 số và 8 số trong Lớp học/Excel kèm khớp mềm; dọn mã thừa tối ưu độ ổn định."
+    "versionCode": 13,
+    "versionName": "1.0.12",
+    "apkUrl": "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.12/ExamLens-v1.0.12.apk",
+    "sha256": "1fd91550a03e5d794b23de5e300b72c46f67ed288de1ef157a1fa74db3ab719b",
+    "changelog": "Bỏ tạm dừng Camera khi quét trùng SBD (vẫn lưu đủ tờ và gắn nhãn trong Danh sách bài); nâng cấp thuật toán OMR giảm báo tô mờ giả; kỳ thi mới khởi tạo 0 mã đề mặc định; thay nhãn 0/40 bài bằng trạng thái Chưa chấm / Hợp lệ / N cần xem."
 }
