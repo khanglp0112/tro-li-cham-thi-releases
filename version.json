@@ -1,7 +1,7 @@
 {
-    "versionCode": 13,
-    "versionName": "1.0.12",
-    "apkUrl": "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.12/ExamLens-v1.0.12.apk",
-    "sha256": "1fd91550a03e5d794b23de5e300b72c46f67ed288de1ef157a1fa74db3ab719b",
-    "changelog": "Bỏ tạm dừng Camera khi quét trùng SBD (vẫn lưu đủ tờ và gắn nhãn trong Danh sách bài); nâng cấp thuật toán OMR giảm báo tô mờ giả; kỳ thi mới khởi tạo 0 mã đề mặc định; thay nhãn 0/40 bài bằng trạng thái Chưa chấm / Hợp lệ / N cần xem."
+    "versionCode": 14,
+    "versionName": "1.0.13",
+    "apkUrl": "https://github.com/khanglp0112/tro-li-cham-thi-releases/releases/download/v1.0.13/ExamLens-v1.0.13.apk",
+    "sha256": "a4d866933a94ea76b1097a176c0c35dfd672a43b82215b0b521552abfcfb7017",
+    "changelog": "Sửa nút Quay lại trên điện thoại dùng Back Stack thực tế thay vì thoát app (Camera chấm bài, Lịch sử bài chấm, Xem ảnh, Đáp án, các tab phụ); thêm thao tác vuốt ngang chuyển ảnh mượt (HorizontalPager) khi xem lịch sử bài đã chấm."
 }
